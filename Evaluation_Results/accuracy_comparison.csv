@@ -1,0 +1,3 @@
+Model,Exact Match (%),item Accuracy (%),quantity Accuracy (%),unit Accuracy (%),color Accuracy (%),intent Accuracy (%)
+V2,96.0,100.0,100.0,98.0,100.0,98.0
+V3,100.0,100.0,100.0,100.0,100.0,100.0

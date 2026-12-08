@@ -1,0 +1,50 @@
+{"message": "cotton ka per kg market rate kya hai?", "target": {"item": "cotton", "quantity": null, "unit": "kg", "color": null, "intent": "price_check"}}
+{"message": "red silk ka bazaar bhav bataiye", "target": {"item": "silk", "quantity": null, "unit": null, "color": "red", "intent": "price_check"}}
+{"message": "linen ke 200 meter ka quotation bhejo", "target": {"item": "linen", "quantity": 200, "unit": "meter", "color": null, "intent": "price_check"}}
+{"message": "black polyester per roll kitne ka hai?", "target": {"item": "polyester", "quantity": null, "unit": "roll", "color": "black", "intent": "price_check"}}
+{"message": "poly cotton ka latest market bhav kya chal raha hai?", "target": {"item": "poly cotton", "quantity": null, "unit": null, "color": null, "intent": "price_check"}}
+{"message": "white linen ka current rate share karo", "target": {"item": "linen", "quantity": null, "unit": null, "color": "white", "intent": "price_check"}}
+{"message": "50 kg green polyester ka price quotation do", "target": {"item": "polyester", "quantity": 50, "unit": "kg", "color": "green", "intent": "price_check"}}
+{"message": "silk fabric ka per meter daam batao", "target": {"item": "silk", "quantity": null, "unit": "meter", "color": null, "intent": "price_check"}}
+{"message": "blue cotton ka wholesale bhav kitna hai?", "target": {"item": "cotton", "quantity": null, "unit": null, "color": "blue", "intent": "price_check"}}
+{"message": "polyester ki updated price list bhejiye", "target": {"item": "polyester", "quantity": null, "unit": null, "color": null, "intent": "price_check"}}
+{"message": "mujhe 350 kg red linen book karna hai", "target": {"item": "linen", "quantity": 350, "unit": "kg", "color": "red", "intent": "order"}}
+{"message": "white silk ke 70 meter order place karo", "target": {"item": "silk", "quantity": 70, "unit": "meter", "color": "white", "intent": "order"}}
+{"message": "black polyester ke 45 roll pack kar do", "target": {"item": "polyester", "quantity": 45, "unit": "roll", "color": "black", "intent": "order"}}
+{"message": "100 kg poly cotton purchase karna hai", "target": {"item": "poly cotton", "quantity": 100, "unit": "kg", "color": null, "intent": "order"}}
+{"message": "green cotton ke 600 meter bhejne ka order lagao", "target": {"item": "cotton", "quantity": 600, "unit": "meter", "color": "green", "intent": "order"}}
+{"message": "sir 90 roll blue linen reserve kar dijiye", "target": {"item": "linen", "quantity": 90, "unit": "roll", "color": "blue", "intent": "order"}}
+{"message": "250 kg silk urgently chahiye", "target": {"item": "silk", "quantity": 250, "unit": "kg", "color": null, "intent": "order"}}
+{"message": "white polyester ka 125 meter order confirm karo", "target": {"item": "polyester", "quantity": 125, "unit": "meter", "color": "white", "intent": "order"}}
+{"message": "black cotton ke 35 roll purchase karne hain", "target": {"item": "cotton", "quantity": 35, "unit": "roll", "color": "black", "intent": "order"}}
+{"message": "poly cotton ka 400 kg maal book karo", "target": {"item": "poly cotton", "quantity": 400, "unit": "kg", "color": null, "intent": "order"}}
+{"message": "red cotton stock mein hai kya?", "target": {"item": "cotton", "quantity": null, "unit": null, "color": "red", "intent": "availability_check"}}
+{"message": "silk ka 100 meter stock available hai?", "target": {"item": "silk", "quantity": 100, "unit": "meter", "color": null, "intent": "availability_check"}}
+{"message": "red polyester abhi warehouse mein milega?", "target": {"item": "polyester", "quantity": null, "unit": null, "color": "red", "intent": "availability_check"}}
+{"message": "white linen ready stock hai kya?", "target": {"item": "linen", "quantity": null, "unit": null, "color": "white", "intent": "availability_check"}}
+{"message": "poly cotton ke 20 roll pade hain kya?", "target": {"item": "poly cotton", "quantity": 20, "unit": "roll", "color": null, "intent": "availability_check"}}
+{"message": "green silk abhi mil sakta hai kya?", "target": {"item": "silk", "quantity": null, "unit": null, "color": "green", "intent": "availability_check"}}
+{"message": "black cotton ka maal godown mein hai?", "target": {"item": "cotton", "quantity": null, "unit": null, "color": "black", "intent": "availability_check"}}
+{"message": "50 kg linen available hai ya nahi?", "target": {"item": "linen", "quantity": 50, "unit": "kg", "color": null, "intent": "availability_check"}}
+{"message": "blue polyester ka stock check karo", "target": {"item": "polyester", "quantity": null, "unit": null, "color": "blue", "intent": "availability_check"}}
+{"message": "cotton ka naya lot abhi available hai?", "target": {"item": "cotton", "quantity": null, "unit": null, "color": null, "intent": "availability_check"}}
+{"message": "mera 300 kg linen kab tak pahunch jayega?", "target": {"item": "linen", "quantity": 300, "unit": "kg", "color": null, "intent": "delivery_enquiry"}}
+{"message": "red silk ka parcel kab dispatch hoga?", "target": {"item": "silk", "quantity": null, "unit": null, "color": "red", "intent": "delivery_enquiry"}}
+{"message": "white cotton ke 150 meter kal tak bhej paoge?", "target": {"item": "cotton", "quantity": 150, "unit": "meter", "color": "white", "intent": "delivery_enquiry"}}
+{"message": "polyester shipment kitne din mein arrive hoga?", "target": {"item": "polyester", "quantity": null, "unit": null, "color": null, "intent": "delivery_enquiry"}}
+{"message": "250 roll black linen kab deliver karoge?", "target": {"item": "linen", "quantity": 250, "unit": "roll", "color": "black", "intent": "delivery_enquiry"}}
+{"message": "mera blue silk order Monday tak aa jayega?", "target": {"item": "silk", "quantity": null, "unit": null, "color": "blue", "intent": "delivery_enquiry"}}
+{"message": "green poly cotton ka dispatch date confirm karo", "target": {"item": "poly cotton", "quantity": null, "unit": null, "color": "green", "intent": "delivery_enquiry"}}
+{"message": "500 meter cotton kitne din mein mil jayega?", "target": {"item": "cotton", "quantity": 500, "unit": "meter", "color": null, "intent": "delivery_enquiry"}}
+{"message": "50 kg polyester ka parcel kab aayega?", "target": {"item": "polyester", "quantity": 50, "unit": "kg", "color": null, "intent": "delivery_enquiry"}}
+{"message": "linen shipment ki expected arrival date batao", "target": {"item": "linen", "quantity": null, "unit": null, "color": null, "intent": "delivery_enquiry"}}
+{"message": "cotton kapda ironing ke liye suitable hai kya?", "target": {"item": "cotton", "quantity": null, "unit": null, "color": null, "intent": "general_enquiry"}}
+{"message": "silk fabric ki softness ke baare mein batao", "target": {"item": "silk", "quantity": null, "unit": null, "color": null, "intent": "general_enquiry"}}
+{"message": "polyester kapde mein wrinkles aate hain kya?", "target": {"item": "polyester", "quantity": null, "unit": null, "color": null, "intent": "general_enquiry"}}
+{"message": "linen ki weaving details share karo", "target": {"item": "linen", "quantity": null, "unit": null, "color": null, "intent": "general_enquiry"}}
+{"message": "poly cotton fabric ki strength kaisi hoti hai?", "target": {"item": "poly cotton", "quantity": null, "unit": null, "color": null, "intent": "general_enquiry"}}
+{"message": "blue silk ke washing instructions batao", "target": {"item": "silk", "quantity": null, "unit": null, "color": "blue", "intent": "general_enquiry"}}
+{"message": "cotton fabric ki texture kaisi hoti hai?", "target": {"item": "cotton", "quantity": null, "unit": null, "color": null, "intent": "general_enquiry"}}
+{"message": "black polyester ka GSM explain karo", "target": {"item": "polyester", "quantity": null, "unit": null, "color": "black", "intent": "general_enquiry"}}
+{"message": "silk fabric ki durability kitni hoti hai?", "target": {"item": "silk", "quantity": null, "unit": null, "color": null, "intent": "general_enquiry"}}
+{"message": "poly cotton ko shrink hone se kaise bachayein?", "target": {"item": "poly cotton", "quantity": null, "unit": null, "color": null, "intent": "general_enquiry"}}

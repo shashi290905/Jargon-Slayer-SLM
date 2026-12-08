@@ -1,0 +1,11 @@
+Model,Intent,Correct,Total,Accuracy (%)
+V2,availability_check,10,10,100.0
+V2,delivery_enquiry,10,10,100.0
+V2,general_enquiry,10,10,100.0
+V2,order,10,10,100.0
+V2,price_check,8,10,80.0
+V3,availability_check,10,10,100.0
+V3,delivery_enquiry,10,10,100.0
+V3,general_enquiry,10,10,100.0
+V3,order,10,10,100.0
+V3,price_check,10,10,100.0

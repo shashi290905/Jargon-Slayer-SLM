@@ -1,0 +1,10 @@
+{
+    "customer_message": "Mujhe 50 meter red cotton chahiye",
+    "prediction": {
+        "item": "cotton",
+        "quantity": 50,
+        "unit": "meter",
+        "color": "red",
+        "intent": "order"
+    }
+}
