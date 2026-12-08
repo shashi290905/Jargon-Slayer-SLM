@@ -188,8 +188,8 @@ Jargon_Slayer_SLM_Submission/
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd Jargon_Slayer_SLM_Submission
+git clone https://github.com/shashi290905/Jargon-Slayer-SLM.git
+cd Jargon-Slayer-SLM
 ```
 
 Install the dependencies:
